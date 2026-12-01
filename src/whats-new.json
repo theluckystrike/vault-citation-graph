@@ -1,0 +1,22 @@
+{
+	"id": "vault-citation-graph",
+	"name": "Vault Citation Graph",
+	"version": "1.0.0",
+	"changes": [
+		"Initial release with local BibTeX and DOI parsing, literature note linking and orphan reference auditing."
+	],
+	"tip": "Run Open citation graph workbench from the command palette to inspect BibTeX links, orphan references, and co-citation clusters in your vault.",
+	"thanks": "Hi, I am Michael, a solo developer in Poland. Vault Citation Graph is part of the NoteMods collection of focused local-first tools. Thank you for trying it in your vault.",
+	"related": [
+		{
+			"id": "vault-graph-rag",
+			"name": "Vault Graph RAG",
+			"blurb": "Local knowledge-graph retrieval with 2-hop backlink expansion and context packs."
+		},
+		{
+			"id": "vault-link-health",
+			"name": "Vault Link Health",
+			"blurb": "Audit broken wikilinks, unresolved aliases, and orphan notes locally."
+		}
+	]
+}
